@@ -21,7 +21,7 @@ public:
 class Solution {
 public:
     vector<int> preorder(Node* root) {
-        output.reserve(10000);
+        // output.reserve(10000);
 
         preorder_helper(root);
 
